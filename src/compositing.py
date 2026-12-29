@@ -97,7 +97,7 @@ def main() -> None:
     print(f"[Compositing] Stage 1: Extracting foreground masks with {cfg['project']['segmentation_model']} ...")
     seg_model = AutoModelForImageSegmentation.from_pretrained(
         cfg["project"]["segmentation_model"], trust_remote_code=True
-    ).to(device).eval()
+    ).float().to(device).eval()
     seg_tf = transforms.Compose([
         transforms.Resize((1024, 1024)),
         transforms.ToTensor(),
@@ -113,9 +113,8 @@ def main() -> None:
                 continue
             img = Image.open(args.dataset_dir / r["reference"]).convert("RGB")
             t0 = time.perf_counter()
-            x = seg_tf(img).unsqueeze(0).to(device)
-            with torch.amp.autocast("cuda", dtype=dtype, enabled=(device == "cuda")):
-                pred = seg_model(x)[-1].sigmoid()[0, 0].float().cpu().numpy()
+            x = seg_tf(img).unsqueeze(0).to(device, dtype=torch.float32)
+            pred = seg_model(x)[-1].sigmoid()[0, 0].float().cpu().numpy()
             if device == "cuda":
                 torch.cuda.synchronize()
             seg_times[sku] = time.perf_counter() - t0

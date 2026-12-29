@@ -177,7 +177,7 @@ def run_visual_target_drift_audit(dataset_dir: Path, out_csv: Path, max_pairs: i
 
     seg_model = AutoModelForImageSegmentation.from_pretrained(
         "ZhengPeng7/BiRefNet", trust_remote_code=True
-    ).to(device).eval()
+    ).float().to(device).eval()
     seg_tf = transforms.Compose([
         transforms.Resize((1024, 1024)),
         transforms.ToTensor(),
@@ -195,9 +195,8 @@ def run_visual_target_drift_audit(dataset_dir: Path, out_csv: Path, max_pairs: i
 
     @torch.no_grad()
     def get_mask(img: Image.Image) -> np.ndarray:
-        x = seg_tf(img).unsqueeze(0).to(device)
-        with torch.amp.autocast("cuda", dtype=torch.bfloat16, enabled=(device == "cuda")):
-            pred = seg_model(x)[-1].sigmoid()[0, 0].float().cpu().numpy()
+        x = seg_tf(img).unsqueeze(0).to(device, dtype=torch.float32)
+        pred = seg_model(x)[-1].sigmoid()[0, 0].float().cpu().numpy()
         return pred
 
     @torch.no_grad()

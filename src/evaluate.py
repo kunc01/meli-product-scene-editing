@@ -85,7 +85,7 @@ def compute_vision_metrics(
     print("[Eval Stage 1/2] Loading BiRefNet, DINOv2, and SigLIP ...")
     seg_model = AutoModelForImageSegmentation.from_pretrained(
         cfg["project"]["segmentation_model"], trust_remote_code=True
-    ).to(device).eval()
+    ).float().to(device).eval()
     seg_tf = transforms.Compose([
         transforms.Resize((1024, 1024)),
         transforms.ToTensor(),
@@ -100,9 +100,8 @@ def compute_vision_metrics(
 
     @torch.no_grad()
     def get_mask(img: Image.Image) -> np.ndarray:
-        x = seg_tf(img).unsqueeze(0).to(device)
-        with torch.amp.autocast("cuda", dtype=torch.bfloat16, enabled=(device == "cuda")):
-            return seg_model(x)[-1].sigmoid()[0, 0].float().cpu().numpy()
+        x = seg_tf(img).unsqueeze(0).to(device, dtype=torch.float32)
+        return seg_model(x)[-1].sigmoid()[0, 0].float().cpu().numpy()
 
     @torch.no_grad()
     def get_masked_dino(img: Image.Image, mask: np.ndarray) -> torch.Tensor:
