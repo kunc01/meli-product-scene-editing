@@ -1,0 +1,45 @@
+{
+  "total_pairs": 324,
+  "splits": {
+    "train": 288,
+    "validation": 36
+  },
+  "split_x_style": {
+    "train::premium-studio": 96,
+    "train::everyday-lifestyle": 96,
+    "train::bold-campaign": 96,
+    "validation::premium-studio": 12,
+    "validation::everyday-lifestyle": 12,
+    "validation::bold-campaign": 12
+  },
+  "unique_instruction_count": 3,
+  "unique_instructions": {
+    "Place this product in a premium studio scene with directional lighting. Preserve the exact product and its label.": 108,
+    "Put this product in a realistic everyday setting with natural light. Preserve the exact product and its label.": 108,
+    "Make a bold campaign scene with saturated colors and geometric props. Preserve the exact product and its label.": 108
+  },
+  "leakage_checks": {
+    "family_id_overlap": [],
+    "sku_overlap": [],
+    "label_overlap": [],
+    "product_category_overlap": []
+  },
+  "missing_files_count": 0,
+  "image_sizes_distribution": {
+    "(1024, 1024)": 648
+  },
+  "sku_material_taxonomy": {
+    "train": {
+      "total": 96,
+      "difficult": 69,
+      "glass_trans": 40,
+      "metal_refl": 55
+    },
+    "validation": {
+      "total": 12,
+      "difficult": 9,
+      "glass_trans": 7,
+      "metal_refl": 8
+    }
+  }
+}

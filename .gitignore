@@ -1,0 +1,29 @@
+# Confidential raw challenge data & large caches (NEVER commit to public repo)
+data/
+dataset/
+meli_challenge_raw/
+synthetic-product-scenes-candidate.zip
+media-ai-technical-challenge-candidate.zip
+technical-challenge.html
+hf_cache/
+hf_datasets/
+*.zip
+*.tar.gz
+
+# Python & notebooks
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets & OS files
+.env
+.DS_Store
+*.pem
+*.key
+
+# Raw full-size generated dumps (commit curated grids, metrics JSON/CSV, logs, and LoRA weights)
+outputs/raw_runs/
+outputs/masks/
