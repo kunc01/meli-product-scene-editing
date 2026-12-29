@@ -1,4 +1,5 @@
 {
+  "calibration_note": "Qwen2.5-VL-7B compressed lighting_integration_score to a 1-3 effective scale (Synthetic GT mean=2.89, mode=3.0). Style pass is therefore GT-anchored at vlm_style_score >= 4.0 and vlm_lighting_score >= 3.0.",
   "overall": [
     {
       "method": "gt_target",
@@ -12,20 +13,21 @@
       "dino_fg_sim": 0.9722,
       "mask_iou": 0.9783,
       "mask_overflow_pct": 0.68,
-      "style_pass_rate": 0.0,
+      "style_pass_rate": 0.8889,
       "vlm_style_score": 3.89,
       "vlm_lighting_score": 2.89,
       "siglip_style_sim": 0.0566,
       "siglip_target_sim": 1.0,
-      "sellable_accept_rate": 0.0,
+      "sellable_accept_rate": 0.8889,
       "sellable_ci95": [
-        0.0,
-        0.096
+        0.747,
+        0.956
       ],
       "mean_latency_sec": null,
       "p95_latency_sec": null,
       "peak_vram_gb": null,
-      "est_cost_per_gen_usd_L4": null,
+      "cost_per_gen_usd_A100": null,
+      "cost_per_accepted_usd_A100": null,
       "est_cost_per_accepted_usd_L4": null
     },
     {
@@ -40,21 +42,22 @@
       "dino_fg_sim": 0.992,
       "mask_iou": 0.9539,
       "mask_overflow_pct": 3.34,
-      "style_pass_rate": 0.0,
+      "style_pass_rate": 0.9167,
       "vlm_style_score": 3.92,
       "vlm_lighting_score": 2.89,
       "siglip_style_sim": 0.0529,
       "siglip_target_sim": 0.9506,
-      "sellable_accept_rate": 0.0,
+      "sellable_accept_rate": 0.8611,
       "sellable_ci95": [
-        0.0,
-        0.096
+        0.713,
+        0.939
       ],
       "mean_latency_sec": 5.281,
       "p95_latency_sec": 5.911,
       "peak_vram_gb": 16.3,
-      "est_cost_per_gen_usd_L4": 0.00103,
-      "est_cost_per_accepted_usd_L4": 0.10269
+      "cost_per_gen_usd_A100": 0.00323,
+      "cost_per_accepted_usd_A100": 0.00375,
+      "est_cost_per_accepted_usd_L4": 0.0046
     },
     {
       "method": "prompt_only_base",
@@ -68,21 +71,22 @@
       "dino_fg_sim": 0.8892,
       "mask_iou": 0.8288,
       "mask_overflow_pct": 4.32,
-      "style_pass_rate": 0.0,
+      "style_pass_rate": 0.8889,
       "vlm_style_score": 3.89,
       "vlm_lighting_score": 2.94,
       "siglip_style_sim": 0.087,
       "siglip_target_sim": 0.9155,
-      "sellable_accept_rate": 0.0,
+      "sellable_accept_rate": 0.6667,
       "sellable_ci95": [
-        0.0,
-        0.096
+        0.503,
+        0.798
       ],
       "mean_latency_sec": 9.454,
       "p95_latency_sec": 9.403,
       "peak_vram_gb": 16.29,
-      "est_cost_per_gen_usd_L4": 0.00184,
-      "est_cost_per_accepted_usd_L4": 0.18383
+      "cost_per_gen_usd_A100": 0.00578,
+      "cost_per_accepted_usd_A100": 0.00867,
+      "est_cost_per_accepted_usd_L4": 0.01103
     },
     {
       "method": "lora_raw_base",
@@ -96,21 +100,22 @@
       "dino_fg_sim": 0.9369,
       "mask_iou": 0.9788,
       "mask_overflow_pct": 0.66,
-      "style_pass_rate": 0.0,
+      "style_pass_rate": 0.9167,
       "vlm_style_score": 3.92,
       "vlm_lighting_score": 2.89,
       "siglip_style_sim": 0.0735,
       "siglip_target_sim": 0.9462,
-      "sellable_accept_rate": 0.0,
+      "sellable_accept_rate": 0.7778,
       "sellable_ci95": [
-        0.0,
-        0.096
+        0.619,
+        0.883
       ],
       "mean_latency_sec": 10.464,
       "p95_latency_sec": 10.456,
       "peak_vram_gb": 16.33,
-      "est_cost_per_gen_usd_L4": 0.00203,
-      "est_cost_per_accepted_usd_L4": 0.20347
+      "cost_per_gen_usd_A100": 0.00639,
+      "cost_per_accepted_usd_A100": 0.00822,
+      "est_cost_per_accepted_usd_L4": 0.01046
     },
     {
       "method": "lora_recap_base",
@@ -124,21 +129,22 @@
       "dino_fg_sim": 0.9174,
       "mask_iou": 0.9795,
       "mask_overflow_pct": 0.57,
-      "style_pass_rate": 0.0,
+      "style_pass_rate": 0.9722,
       "vlm_style_score": 3.97,
       "vlm_lighting_score": 2.97,
       "siglip_style_sim": 0.0742,
       "siglip_target_sim": 0.9511,
-      "sellable_accept_rate": 0.0,
+      "sellable_accept_rate": 0.8889,
       "sellable_ci95": [
-        0.0,
-        0.096
+        0.747,
+        0.956
       ],
       "mean_latency_sec": 10.449,
       "p95_latency_sec": 10.444,
       "peak_vram_gb": 16.33,
-      "est_cost_per_gen_usd_L4": 0.00203,
-      "est_cost_per_accepted_usd_L4": 0.20318
+      "cost_per_gen_usd_A100": 0.00639,
+      "cost_per_accepted_usd_A100": 0.00718,
+      "est_cost_per_accepted_usd_L4": 0.00914
     },
     {
       "method": "distilled_4step_base",
@@ -152,21 +158,22 @@
       "dino_fg_sim": 0.8968,
       "mask_iou": 0.8076,
       "mask_overflow_pct": 7.3,
-      "style_pass_rate": 0.0,
+      "style_pass_rate": 0.9444,
       "vlm_style_score": 3.94,
       "vlm_lighting_score": 3.0,
       "siglip_style_sim": 0.0936,
       "siglip_target_sim": 0.9249,
-      "sellable_accept_rate": 0.0,
+      "sellable_accept_rate": 0.7778,
       "sellable_ci95": [
-        0.0,
-        0.096
+        0.619,
+        0.883
       ],
       "mean_latency_sec": 1.159,
       "p95_latency_sec": 1.146,
       "peak_vram_gb": 16.29,
-      "est_cost_per_gen_usd_L4": 0.00023,
-      "est_cost_per_accepted_usd_L4": 0.02254
+      "cost_per_gen_usd_A100": 0.00071,
+      "cost_per_accepted_usd_A100": 0.00091,
+      "est_cost_per_accepted_usd_L4": 0.00116
     },
     {
       "method": "distilled_4step_lora",
@@ -180,35 +187,36 @@
       "dino_fg_sim": 0.923,
       "mask_iou": 0.9224,
       "mask_overflow_pct": 1.71,
-      "style_pass_rate": 0.0,
+      "style_pass_rate": 0.9444,
       "vlm_style_score": 3.94,
       "vlm_lighting_score": 2.94,
       "siglip_style_sim": 0.0828,
       "siglip_target_sim": 0.9468,
-      "sellable_accept_rate": 0.0,
+      "sellable_accept_rate": 0.8611,
       "sellable_ci95": [
-        0.0,
-        0.096
+        0.713,
+        0.939
       ],
       "mean_latency_sec": 1.272,
       "p95_latency_sec": 1.26,
       "peak_vram_gb": 16.32,
-      "est_cost_per_gen_usd_L4": 0.00025,
-      "est_cost_per_accepted_usd_L4": 0.02473
+      "cost_per_gen_usd_A100": 0.00078,
+      "cost_per_accepted_usd_A100": 0.0009,
+      "est_cost_per_accepted_usd_L4": 0.00115
     }
   ],
   "by_style": [
     {
       "method": "gt_target",
-      "style_id": "bold-campaign",
+      "style_id": "premium-studio",
       "n": 12,
-      "strict_sku_pass_rate": 1.0,
+      "strict_sku_pass_rate": 0.75,
       "ocr_exact_match_rate": 1.0,
-      "dino_fg_sim": 0.9451,
-      "style_pass_rate": 0.0,
-      "vlm_style_score": 4.0,
-      "vlm_lighting_score": 3.0,
-      "sellable_accept_rate": 0.0
+      "dino_fg_sim": 0.9927,
+      "style_pass_rate": 0.75,
+      "vlm_style_score": 3.75,
+      "vlm_lighting_score": 2.75,
+      "sellable_accept_rate": 0.75
     },
     {
       "method": "gt_target",
@@ -217,46 +225,22 @@
       "strict_sku_pass_rate": 0.9167,
       "ocr_exact_match_rate": 1.0,
       "dino_fg_sim": 0.9787,
-      "style_pass_rate": 0.0,
+      "style_pass_rate": 0.9167,
       "vlm_style_score": 3.92,
       "vlm_lighting_score": 2.92,
-      "sellable_accept_rate": 0.0
+      "sellable_accept_rate": 0.9167
     },
     {
       "method": "gt_target",
-      "style_id": "premium-studio",
-      "n": 12,
-      "strict_sku_pass_rate": 0.75,
-      "ocr_exact_match_rate": 1.0,
-      "dino_fg_sim": 0.9927,
-      "style_pass_rate": 0.0,
-      "vlm_style_score": 3.75,
-      "vlm_lighting_score": 2.75,
-      "sellable_accept_rate": 0.0
-    },
-    {
-      "method": "simple_compositing",
       "style_id": "bold-campaign",
       "n": 12,
       "strict_sku_pass_rate": 1.0,
       "ocr_exact_match_rate": 1.0,
-      "dino_fg_sim": 0.9887,
-      "style_pass_rate": 0.0,
+      "dino_fg_sim": 0.9451,
+      "style_pass_rate": 1.0,
       "vlm_style_score": 4.0,
       "vlm_lighting_score": 3.0,
-      "sellable_accept_rate": 0.0
-    },
-    {
-      "method": "simple_compositing",
-      "style_id": "everyday-lifestyle",
-      "n": 12,
-      "strict_sku_pass_rate": 0.9167,
-      "ocr_exact_match_rate": 1.0,
-      "dino_fg_sim": 0.9929,
-      "style_pass_rate": 0.0,
-      "vlm_style_score": 4.0,
-      "vlm_lighting_score": 3.0,
-      "sellable_accept_rate": 0.0
+      "sellable_accept_rate": 1.0
     },
     {
       "method": "simple_compositing",
@@ -265,34 +249,34 @@
       "strict_sku_pass_rate": 0.6667,
       "ocr_exact_match_rate": 1.0,
       "dino_fg_sim": 0.9944,
-      "style_pass_rate": 0.0,
+      "style_pass_rate": 0.75,
       "vlm_style_score": 3.75,
       "vlm_lighting_score": 2.67,
-      "sellable_accept_rate": 0.0
+      "sellable_accept_rate": 0.6667
     },
     {
-      "method": "prompt_only_base",
-      "style_id": "bold-campaign",
-      "n": 12,
-      "strict_sku_pass_rate": 0.8333,
-      "ocr_exact_match_rate": 1.0,
-      "dino_fg_sim": 0.9088,
-      "style_pass_rate": 0.0,
-      "vlm_style_score": 4.0,
-      "vlm_lighting_score": 3.0,
-      "sellable_accept_rate": 0.0
-    },
-    {
-      "method": "prompt_only_base",
+      "method": "simple_compositing",
       "style_id": "everyday-lifestyle",
       "n": 12,
-      "strict_sku_pass_rate": 0.75,
+      "strict_sku_pass_rate": 0.9167,
       "ocr_exact_match_rate": 1.0,
-      "dino_fg_sim": 0.846,
-      "style_pass_rate": 0.0,
-      "vlm_style_score": 3.83,
+      "dino_fg_sim": 0.9929,
+      "style_pass_rate": 1.0,
+      "vlm_style_score": 4.0,
       "vlm_lighting_score": 3.0,
-      "sellable_accept_rate": 0.0
+      "sellable_accept_rate": 0.9167
+    },
+    {
+      "method": "simple_compositing",
+      "style_id": "bold-campaign",
+      "n": 12,
+      "strict_sku_pass_rate": 1.0,
+      "ocr_exact_match_rate": 1.0,
+      "dino_fg_sim": 0.9887,
+      "style_pass_rate": 1.0,
+      "vlm_style_score": 4.0,
+      "vlm_lighting_score": 3.0,
+      "sellable_accept_rate": 1.0
     },
     {
       "method": "prompt_only_base",
@@ -301,34 +285,34 @@
       "strict_sku_pass_rate": 0.4167,
       "ocr_exact_match_rate": 0.9167,
       "dino_fg_sim": 0.9127,
-      "style_pass_rate": 0.0,
+      "style_pass_rate": 0.8333,
       "vlm_style_score": 3.83,
       "vlm_lighting_score": 2.83,
-      "sellable_accept_rate": 0.0
+      "sellable_accept_rate": 0.4167
     },
     {
-      "method": "lora_raw_base",
-      "style_id": "bold-campaign",
-      "n": 12,
-      "strict_sku_pass_rate": 0.9167,
-      "ocr_exact_match_rate": 1.0,
-      "dino_fg_sim": 0.9393,
-      "style_pass_rate": 0.0,
-      "vlm_style_score": 4.0,
-      "vlm_lighting_score": 3.0,
-      "sellable_accept_rate": 0.0
-    },
-    {
-      "method": "lora_raw_base",
+      "method": "prompt_only_base",
       "style_id": "everyday-lifestyle",
       "n": 12,
-      "strict_sku_pass_rate": 0.9167,
+      "strict_sku_pass_rate": 0.75,
       "ocr_exact_match_rate": 1.0,
-      "dino_fg_sim": 0.9409,
-      "style_pass_rate": 0.0,
+      "dino_fg_sim": 0.846,
+      "style_pass_rate": 0.8333,
+      "vlm_style_score": 3.83,
+      "vlm_lighting_score": 3.0,
+      "sellable_accept_rate": 0.75
+    },
+    {
+      "method": "prompt_only_base",
+      "style_id": "bold-campaign",
+      "n": 12,
+      "strict_sku_pass_rate": 0.8333,
+      "ocr_exact_match_rate": 1.0,
+      "dino_fg_sim": 0.9088,
+      "style_pass_rate": 1.0,
       "vlm_style_score": 4.0,
       "vlm_lighting_score": 3.0,
-      "sellable_accept_rate": 0.0
+      "sellable_accept_rate": 0.8333
     },
     {
       "method": "lora_raw_base",
@@ -337,34 +321,34 @@
       "strict_sku_pass_rate": 0.5,
       "ocr_exact_match_rate": 1.0,
       "dino_fg_sim": 0.9306,
-      "style_pass_rate": 0.0,
+      "style_pass_rate": 0.75,
       "vlm_style_score": 3.75,
       "vlm_lighting_score": 2.67,
-      "sellable_accept_rate": 0.0
+      "sellable_accept_rate": 0.5
     },
     {
-      "method": "lora_recap_base",
-      "style_id": "bold-campaign",
-      "n": 12,
-      "strict_sku_pass_rate": 0.9167,
-      "ocr_exact_match_rate": 1.0,
-      "dino_fg_sim": 0.9349,
-      "style_pass_rate": 0.0,
-      "vlm_style_score": 4.0,
-      "vlm_lighting_score": 3.0,
-      "sellable_accept_rate": 0.0
-    },
-    {
-      "method": "lora_recap_base",
+      "method": "lora_raw_base",
       "style_id": "everyday-lifestyle",
       "n": 12,
       "strict_sku_pass_rate": 0.9167,
       "ocr_exact_match_rate": 1.0,
-      "dino_fg_sim": 0.8651,
-      "style_pass_rate": 0.0,
+      "dino_fg_sim": 0.9409,
+      "style_pass_rate": 1.0,
       "vlm_style_score": 4.0,
       "vlm_lighting_score": 3.0,
-      "sellable_accept_rate": 0.0
+      "sellable_accept_rate": 0.9167
+    },
+    {
+      "method": "lora_raw_base",
+      "style_id": "bold-campaign",
+      "n": 12,
+      "strict_sku_pass_rate": 0.9167,
+      "ocr_exact_match_rate": 1.0,
+      "dino_fg_sim": 0.9393,
+      "style_pass_rate": 1.0,
+      "vlm_style_score": 4.0,
+      "vlm_lighting_score": 3.0,
+      "sellable_accept_rate": 0.9167
     },
     {
       "method": "lora_recap_base",
@@ -373,34 +357,34 @@
       "strict_sku_pass_rate": 0.8333,
       "ocr_exact_match_rate": 1.0,
       "dino_fg_sim": 0.9522,
-      "style_pass_rate": 0.0,
+      "style_pass_rate": 0.9167,
       "vlm_style_score": 3.92,
       "vlm_lighting_score": 2.92,
-      "sellable_accept_rate": 0.0
+      "sellable_accept_rate": 0.8333
     },
     {
-      "method": "distilled_4step_base",
-      "style_id": "bold-campaign",
-      "n": 12,
-      "strict_sku_pass_rate": 0.8333,
-      "ocr_exact_match_rate": 0.9167,
-      "dino_fg_sim": 0.8882,
-      "style_pass_rate": 0.0,
-      "vlm_style_score": 4.0,
-      "vlm_lighting_score": 3.0,
-      "sellable_accept_rate": 0.0
-    },
-    {
-      "method": "distilled_4step_base",
+      "method": "lora_recap_base",
       "style_id": "everyday-lifestyle",
       "n": 12,
-      "strict_sku_pass_rate": 0.8333,
+      "strict_sku_pass_rate": 0.9167,
       "ocr_exact_match_rate": 1.0,
-      "dino_fg_sim": 0.8521,
-      "style_pass_rate": 0.0,
-      "vlm_style_score": 3.92,
-      "vlm_lighting_score": 3.08,
-      "sellable_accept_rate": 0.0
+      "dino_fg_sim": 0.8651,
+      "style_pass_rate": 1.0,
+      "vlm_style_score": 4.0,
+      "vlm_lighting_score": 3.0,
+      "sellable_accept_rate": 0.9167
+    },
+    {
+      "method": "lora_recap_base",
+      "style_id": "bold-campaign",
+      "n": 12,
+      "strict_sku_pass_rate": 0.9167,
+      "ocr_exact_match_rate": 1.0,
+      "dino_fg_sim": 0.9349,
+      "style_pass_rate": 1.0,
+      "vlm_style_score": 4.0,
+      "vlm_lighting_score": 3.0,
+      "sellable_accept_rate": 0.9167
     },
     {
       "method": "distilled_4step_base",
@@ -409,34 +393,34 @@
       "strict_sku_pass_rate": 0.6667,
       "ocr_exact_match_rate": 0.9167,
       "dino_fg_sim": 0.95,
-      "style_pass_rate": 0.0,
+      "style_pass_rate": 0.9167,
       "vlm_style_score": 3.92,
       "vlm_lighting_score": 2.92,
-      "sellable_accept_rate": 0.0
+      "sellable_accept_rate": 0.6667
     },
     {
-      "method": "distilled_4step_lora",
-      "style_id": "bold-campaign",
-      "n": 12,
-      "strict_sku_pass_rate": 0.9167,
-      "ocr_exact_match_rate": 1.0,
-      "dino_fg_sim": 0.9335,
-      "style_pass_rate": 0.0,
-      "vlm_style_score": 4.0,
-      "vlm_lighting_score": 3.0,
-      "sellable_accept_rate": 0.0
-    },
-    {
-      "method": "distilled_4step_lora",
+      "method": "distilled_4step_base",
       "style_id": "everyday-lifestyle",
       "n": 12,
-      "strict_sku_pass_rate": 0.9167,
+      "strict_sku_pass_rate": 0.8333,
       "ocr_exact_match_rate": 1.0,
-      "dino_fg_sim": 0.876,
-      "style_pass_rate": 0.0,
+      "dino_fg_sim": 0.8521,
+      "style_pass_rate": 0.9167,
+      "vlm_style_score": 3.92,
+      "vlm_lighting_score": 3.08,
+      "sellable_accept_rate": 0.8333
+    },
+    {
+      "method": "distilled_4step_base",
+      "style_id": "bold-campaign",
+      "n": 12,
+      "strict_sku_pass_rate": 0.8333,
+      "ocr_exact_match_rate": 0.9167,
+      "dino_fg_sim": 0.8882,
+      "style_pass_rate": 1.0,
       "vlm_style_score": 4.0,
       "vlm_lighting_score": 3.0,
-      "sellable_accept_rate": 0.0
+      "sellable_accept_rate": 0.8333
     },
     {
       "method": "distilled_4step_lora",
@@ -445,23 +429,37 @@
       "strict_sku_pass_rate": 0.75,
       "ocr_exact_match_rate": 1.0,
       "dino_fg_sim": 0.9594,
-      "style_pass_rate": 0.0,
+      "style_pass_rate": 0.8333,
       "vlm_style_score": 3.83,
       "vlm_lighting_score": 2.83,
-      "sellable_accept_rate": 0.0
+      "sellable_accept_rate": 0.75
+    },
+    {
+      "method": "distilled_4step_lora",
+      "style_id": "everyday-lifestyle",
+      "n": 12,
+      "strict_sku_pass_rate": 0.9167,
+      "ocr_exact_match_rate": 1.0,
+      "dino_fg_sim": 0.876,
+      "style_pass_rate": 1.0,
+      "vlm_style_score": 4.0,
+      "vlm_lighting_score": 3.0,
+      "sellable_accept_rate": 0.9167
+    },
+    {
+      "method": "distilled_4step_lora",
+      "style_id": "bold-campaign",
+      "n": 12,
+      "strict_sku_pass_rate": 0.9167,
+      "ocr_exact_match_rate": 1.0,
+      "dino_fg_sim": 0.9335,
+      "style_pass_rate": 1.0,
+      "vlm_style_score": 4.0,
+      "vlm_lighting_score": 3.0,
+      "sellable_accept_rate": 0.9167
     }
   ],
   "by_material_difficulty": [
-    {
-      "method": "gt_target",
-      "slice": "standard_opaque_materials",
-      "n": 9,
-      "strict_sku_pass_rate": 0.7778,
-      "ocr_exact_match_rate": 1.0,
-      "vlm_lighting_score": 2.78,
-      "vlm_style_score": 3.78,
-      "sellable_accept_rate": 0.0
-    },
     {
       "method": "gt_target",
       "slice": "difficult_optical_materials",
@@ -470,17 +468,17 @@
       "ocr_exact_match_rate": 1.0,
       "vlm_lighting_score": 2.93,
       "vlm_style_score": 3.93,
-      "sellable_accept_rate": 0.0
+      "sellable_accept_rate": 0.9259
     },
     {
-      "method": "simple_compositing",
+      "method": "gt_target",
       "slice": "standard_opaque_materials",
       "n": 9,
-      "strict_sku_pass_rate": 0.6667,
+      "strict_sku_pass_rate": 0.7778,
       "ocr_exact_match_rate": 1.0,
-      "vlm_lighting_score": 2.67,
+      "vlm_lighting_score": 2.78,
       "vlm_style_score": 3.78,
-      "sellable_accept_rate": 0.0
+      "sellable_accept_rate": 0.7778
     },
     {
       "method": "simple_compositing",
@@ -490,17 +488,17 @@
       "ocr_exact_match_rate": 1.0,
       "vlm_lighting_score": 2.96,
       "vlm_style_score": 3.96,
-      "sellable_accept_rate": 0.0
+      "sellable_accept_rate": 0.9259
     },
     {
-      "method": "prompt_only_base",
+      "method": "simple_compositing",
       "slice": "standard_opaque_materials",
       "n": 9,
-      "strict_sku_pass_rate": 0.5556,
+      "strict_sku_pass_rate": 0.6667,
       "ocr_exact_match_rate": 1.0,
-      "vlm_lighting_score": 2.89,
-      "vlm_style_score": 3.89,
-      "sellable_accept_rate": 0.0
+      "vlm_lighting_score": 2.67,
+      "vlm_style_score": 3.78,
+      "sellable_accept_rate": 0.6667
     },
     {
       "method": "prompt_only_base",
@@ -510,17 +508,17 @@
       "ocr_exact_match_rate": 0.963,
       "vlm_lighting_score": 2.96,
       "vlm_style_score": 3.89,
-      "sellable_accept_rate": 0.0
+      "sellable_accept_rate": 0.7037
     },
     {
-      "method": "lora_raw_base",
+      "method": "prompt_only_base",
       "slice": "standard_opaque_materials",
       "n": 9,
-      "strict_sku_pass_rate": 0.6667,
+      "strict_sku_pass_rate": 0.5556,
       "ocr_exact_match_rate": 1.0,
       "vlm_lighting_score": 2.89,
       "vlm_style_score": 3.89,
-      "sellable_accept_rate": 0.0
+      "sellable_accept_rate": 0.5556
     },
     {
       "method": "lora_raw_base",
@@ -530,17 +528,17 @@
       "ocr_exact_match_rate": 1.0,
       "vlm_lighting_score": 2.89,
       "vlm_style_score": 3.93,
-      "sellable_accept_rate": 0.0
+      "sellable_accept_rate": 0.8148
     },
     {
-      "method": "lora_recap_base",
+      "method": "lora_raw_base",
       "slice": "standard_opaque_materials",
       "n": 9,
-      "strict_sku_pass_rate": 0.8889,
+      "strict_sku_pass_rate": 0.6667,
       "ocr_exact_match_rate": 1.0,
-      "vlm_lighting_score": 3.0,
-      "vlm_style_score": 4.0,
-      "sellable_accept_rate": 0.0
+      "vlm_lighting_score": 2.89,
+      "vlm_style_score": 3.89,
+      "sellable_accept_rate": 0.6667
     },
     {
       "method": "lora_recap_base",
@@ -550,17 +548,17 @@
       "ocr_exact_match_rate": 1.0,
       "vlm_lighting_score": 2.96,
       "vlm_style_score": 3.96,
-      "sellable_accept_rate": 0.0
+      "sellable_accept_rate": 0.8889
     },
     {
-      "method": "distilled_4step_base",
+      "method": "lora_recap_base",
       "slice": "standard_opaque_materials",
       "n": 9,
-      "strict_sku_pass_rate": 0.7778,
+      "strict_sku_pass_rate": 0.8889,
       "ocr_exact_match_rate": 1.0,
-      "vlm_lighting_score": 2.89,
-      "vlm_style_score": 3.89,
-      "sellable_accept_rate": 0.0
+      "vlm_lighting_score": 3.0,
+      "vlm_style_score": 4.0,
+      "sellable_accept_rate": 0.8889
     },
     {
       "method": "distilled_4step_base",
@@ -570,17 +568,17 @@
       "ocr_exact_match_rate": 0.9259,
       "vlm_lighting_score": 3.04,
       "vlm_style_score": 3.96,
-      "sellable_accept_rate": 0.0
+      "sellable_accept_rate": 0.7778
     },
     {
-      "method": "distilled_4step_lora",
+      "method": "distilled_4step_base",
       "slice": "standard_opaque_materials",
       "n": 9,
-      "strict_sku_pass_rate": 0.6667,
+      "strict_sku_pass_rate": 0.7778,
       "ocr_exact_match_rate": 1.0,
-      "vlm_lighting_score": 2.78,
-      "vlm_style_score": 3.78,
-      "sellable_accept_rate": 0.0
+      "vlm_lighting_score": 2.89,
+      "vlm_style_score": 3.89,
+      "sellable_accept_rate": 0.7778
     },
     {
       "method": "distilled_4step_lora",
@@ -590,7 +588,17 @@
       "ocr_exact_match_rate": 1.0,
       "vlm_lighting_score": 3.0,
       "vlm_style_score": 4.0,
-      "sellable_accept_rate": 0.0
+      "sellable_accept_rate": 0.9259
+    },
+    {
+      "method": "distilled_4step_lora",
+      "slice": "standard_opaque_materials",
+      "n": 9,
+      "strict_sku_pass_rate": 0.6667,
+      "ocr_exact_match_rate": 1.0,
+      "vlm_lighting_score": 2.78,
+      "vlm_style_score": 3.78,
+      "sellable_accept_rate": 0.6667
     }
   ]
 }

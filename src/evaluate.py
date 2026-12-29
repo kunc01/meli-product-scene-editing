@@ -313,7 +313,8 @@ def run_vlm_judge(
         & (df["vlm_label_ok"] == 1)
         & (df["ocr_exact_match"] == 1)
     ).astype(int)
-    df["style_pass"] = ((df["vlm_style_score"] >= 4.0) & (df["vlm_lighting_score"] >= 4.0)).astype(int)
+    # GT-anchored calibration: Qwen2.5-VL-7B compresses lighting_integration_score to 1-3 (GT mode=3.0)
+    df["style_pass"] = ((df["vlm_style_score"] >= 4.0) & (df["vlm_lighting_score"] >= 3.0)).astype(int)
     df["sellable_accept"] = ((df["strict_sku_pass"] == 1) & (df["style_pass"] == 1)).astype(int)
 
     del model, processor
