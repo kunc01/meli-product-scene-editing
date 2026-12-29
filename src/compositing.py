@@ -134,7 +134,7 @@ def main() -> None:
         cfg["project"]["base_checkpoint"], torch_dtype=dtype
     )
     total_vram_gb = torch.cuda.get_device_properties(0).total_memory / (1024 ** 3) if device == "cuda" else 0.0
-    if device == "cuda" and total_vram_gb < 32.0:
+    if device == "cuda" and total_vram_gb < 18.0:
         pipe.enable_model_cpu_offload()
     else:
         pipe.to(device)
@@ -164,8 +164,11 @@ def main() -> None:
             generator=gen,
         ).images[0]
 
-        cat_img = Image.open(args.dataset_dir / r["reference"]).convert("RGB")
-        comp_img = composite_foreground_with_shadow(cat_img, sku_masks[sku], bg_img)
+        cat_img = Image.open(args.dataset_dir / r["reference"]).convert("RGB").resize((width, height), Image.Resampling.LANCZOS)
+        mask_resized = np.array(
+            Image.fromarray((sku_masks[sku] * 255).astype(np.uint8)).resize((width, height), Image.Resampling.BILINEAR)
+        ).astype(np.float32) / 255.0
+        comp_img = composite_foreground_with_shadow(cat_img, mask_resized, bg_img)
         if device == "cuda":
             torch.cuda.synchronize()
         dt = (time.perf_counter() - t0) + seg_times[sku]

@@ -100,9 +100,9 @@ def main() -> None:
     print(f"[{args.run_name}] Loading {model_id} (steps={steps}, cfg={guidance}, prompt={args.prompt_mode}) ...")
     pipe = Flux2KleinPipeline.from_pretrained(model_id, torch_dtype=dtype)
     total_vram_gb = torch.cuda.get_device_properties(0).total_memory / (1024 ** 3) if device == "cuda" else 0.0
-    if device == "cuda" and total_vram_gb < 32.0:
+    if device == "cuda" and total_vram_gb < 18.0:
         pipe.enable_model_cpu_offload()
-        print(f"[{args.run_name}] Enabled model_cpu_offload for {total_vram_gb:.1f}GB GPU (zero-OOM mode)")
+        print(f"[{args.run_name}] Enabled model_cpu_offload for {total_vram_gb:.1f}GB GPU")
     else:
         pipe.to(device)
 
@@ -126,7 +126,7 @@ def main() -> None:
         style_id = r["style_id"]
         seed = seed_base + pair_idx
         prompt = select_prompt(r, args.prompt_mode)
-        ref_img = Image.open(args.dataset_dir / r["reference"]).convert("RGB")
+        ref_img = Image.open(args.dataset_dir / r["reference"]).convert("RGB").resize((width, height), Image.Resampling.LANCZOS)
 
         gen = torch.Generator(device=device).manual_seed(seed)
         t0 = time.perf_counter()
