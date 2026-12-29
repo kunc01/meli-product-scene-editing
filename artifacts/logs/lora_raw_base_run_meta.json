@@ -1,0 +1,354 @@
+{
+  "run_name": "lora_raw_base",
+  "checkpoint": "black-forest-labs/FLUX.2-klein-base-4B",
+  "use_distilled": false,
+  "lora_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/adapters/lora_raw_r16",
+  "lora_loaded": true,
+  "lora_scale": 1.0,
+  "prompt_mode": "raw",
+  "steps": 20,
+  "guidance_scale": 4.0,
+  "height": 768,
+  "width": 768,
+  "seed_base": 2026,
+  "gpu_name": "NVIDIA A100-SXM4-80GB",
+  "num_images": 36,
+  "mean_latency_sec": 10.464,
+  "p50_latency_sec": 10.447,
+  "p95_latency_sec": 10.456,
+  "peak_vram_gb": 16.33,
+  "env_versions": {
+    "torch": "2.14.1+cu130",
+    "diffusers": "0.44.0.dev0",
+    "transformers": "5.27.1",
+    "peft": "0.22.0",
+    "accelerate": "1.16.0",
+    "safetensors": "0.8.0"
+  },
+  "records": [
+    {
+      "pair_idx": 96,
+      "sku": "FLT33",
+      "style_id": "premium-studio",
+      "seed": 2122,
+      "prompt": "Place this product in a premium studio scene with directional lighting. Preserve the exact product and its label.",
+      "latency_sec": 11.065,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/FLT33__premium-studio.png"
+    },
+    {
+      "pair_idx": 97,
+      "sku": "FLT33",
+      "style_id": "everyday-lifestyle",
+      "seed": 2123,
+      "prompt": "Put this product in a realistic everyday setting with natural light. Preserve the exact product and its label.",
+      "latency_sec": 10.425,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/FLT33__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 98,
+      "sku": "FLT33",
+      "style_id": "bold-campaign",
+      "seed": 2124,
+      "prompt": "Make a bold campaign scene with saturated colors and geometric props. Preserve the exact product and its label.",
+      "latency_sec": 10.43,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/FLT33__bold-campaign.png"
+    },
+    {
+      "pair_idx": 99,
+      "sku": "GOG34",
+      "style_id": "premium-studio",
+      "seed": 2125,
+      "prompt": "Place this product in a premium studio scene with directional lighting. Preserve the exact product and its label.",
+      "latency_sec": 10.44,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/GOG34__premium-studio.png"
+    },
+    {
+      "pair_idx": 100,
+      "sku": "GOG34",
+      "style_id": "everyday-lifestyle",
+      "seed": 2126,
+      "prompt": "Put this product in a realistic everyday setting with natural light. Preserve the exact product and its label.",
+      "latency_sec": 10.445,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/GOG34__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 101,
+      "sku": "GOG34",
+      "style_id": "bold-campaign",
+      "seed": 2127,
+      "prompt": "Make a bold campaign scene with saturated colors and geometric props. Preserve the exact product and its label.",
+      "latency_sec": 10.453,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/GOG34__bold-campaign.png"
+    },
+    {
+      "pair_idx": 102,
+      "sku": "HRD35",
+      "style_id": "premium-studio",
+      "seed": 2128,
+      "prompt": "Place this product in a premium studio scene with directional lighting. Preserve the exact product and its label.",
+      "latency_sec": 10.449,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/HRD35__premium-studio.png"
+    },
+    {
+      "pair_idx": 103,
+      "sku": "HRD35",
+      "style_id": "everyday-lifestyle",
+      "seed": 2129,
+      "prompt": "Put this product in a realistic everyday setting with natural light. Preserve the exact product and its label.",
+      "latency_sec": 10.443,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/HRD35__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 104,
+      "sku": "HRD35",
+      "style_id": "bold-campaign",
+      "seed": 2130,
+      "prompt": "Make a bold campaign scene with saturated colors and geometric props. Preserve the exact product and its label.",
+      "latency_sec": 10.447,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/HRD35__bold-campaign.png"
+    },
+    {
+      "pair_idx": 105,
+      "sku": "TRV36",
+      "style_id": "premium-studio",
+      "seed": 2131,
+      "prompt": "Place this product in a premium studio scene with directional lighting. Preserve the exact product and its label.",
+      "latency_sec": 10.445,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/TRV36__premium-studio.png"
+    },
+    {
+      "pair_idx": 106,
+      "sku": "TRV36",
+      "style_id": "everyday-lifestyle",
+      "seed": 2132,
+      "prompt": "Put this product in a realistic everyday setting with natural light. Preserve the exact product and its label.",
+      "latency_sec": 10.453,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/TRV36__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 107,
+      "sku": "TRV36",
+      "style_id": "bold-campaign",
+      "seed": 2133,
+      "prompt": "Make a bold campaign scene with saturated colors and geometric props. Preserve the exact product and its label.",
+      "latency_sec": 10.443,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/TRV36__bold-campaign.png"
+    },
+    {
+      "pair_idx": 300,
+      "sku": "SKU107",
+      "style_id": "premium-studio",
+      "seed": 2326,
+      "prompt": "Place this product in a premium studio scene with directional lighting. Preserve the exact product and its label.",
+      "latency_sec": 10.441,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/SKU107__premium-studio.png"
+    },
+    {
+      "pair_idx": 301,
+      "sku": "SKU107",
+      "style_id": "everyday-lifestyle",
+      "seed": 2327,
+      "prompt": "Put this product in a realistic everyday setting with natural light. Preserve the exact product and its label.",
+      "latency_sec": 10.44,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/SKU107__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 302,
+      "sku": "SKU107",
+      "style_id": "bold-campaign",
+      "seed": 2328,
+      "prompt": "Make a bold campaign scene with saturated colors and geometric props. Preserve the exact product and its label.",
+      "latency_sec": 10.442,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/SKU107__bold-campaign.png"
+    },
+    {
+      "pair_idx": 303,
+      "sku": "SKU108",
+      "style_id": "premium-studio",
+      "seed": 2329,
+      "prompt": "Place this product in a premium studio scene with directional lighting. Preserve the exact product and its label.",
+      "latency_sec": 10.448,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/SKU108__premium-studio.png"
+    },
+    {
+      "pair_idx": 304,
+      "sku": "SKU108",
+      "style_id": "everyday-lifestyle",
+      "seed": 2330,
+      "prompt": "Put this product in a realistic everyday setting with natural light. Preserve the exact product and its label.",
+      "latency_sec": 10.457,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/SKU108__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 305,
+      "sku": "SKU108",
+      "style_id": "bold-campaign",
+      "seed": 2331,
+      "prompt": "Make a bold campaign scene with saturated colors and geometric props. Preserve the exact product and its label.",
+      "latency_sec": 10.447,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/SKU108__bold-campaign.png"
+    },
+    {
+      "pair_idx": 306,
+      "sku": "SKU109",
+      "style_id": "premium-studio",
+      "seed": 2332,
+      "prompt": "Place this product in a premium studio scene with directional lighting. Preserve the exact product and its label.",
+      "latency_sec": 10.451,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/SKU109__premium-studio.png"
+    },
+    {
+      "pair_idx": 307,
+      "sku": "SKU109",
+      "style_id": "everyday-lifestyle",
+      "seed": 2333,
+      "prompt": "Put this product in a realistic everyday setting with natural light. Preserve the exact product and its label.",
+      "latency_sec": 10.454,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/SKU109__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 308,
+      "sku": "SKU109",
+      "style_id": "bold-campaign",
+      "seed": 2334,
+      "prompt": "Make a bold campaign scene with saturated colors and geometric props. Preserve the exact product and its label.",
+      "latency_sec": 10.456,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/SKU109__bold-campaign.png"
+    },
+    {
+      "pair_idx": 309,
+      "sku": "SKU110",
+      "style_id": "premium-studio",
+      "seed": 2335,
+      "prompt": "Place this product in a premium studio scene with directional lighting. Preserve the exact product and its label.",
+      "latency_sec": 10.447,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/SKU110__premium-studio.png"
+    },
+    {
+      "pair_idx": 310,
+      "sku": "SKU110",
+      "style_id": "everyday-lifestyle",
+      "seed": 2336,
+      "prompt": "Put this product in a realistic everyday setting with natural light. Preserve the exact product and its label.",
+      "latency_sec": 10.443,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/SKU110__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 311,
+      "sku": "SKU110",
+      "style_id": "bold-campaign",
+      "seed": 2337,
+      "prompt": "Make a bold campaign scene with saturated colors and geometric props. Preserve the exact product and its label.",
+      "latency_sec": 10.444,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/SKU110__bold-campaign.png"
+    },
+    {
+      "pair_idx": 312,
+      "sku": "SKU111",
+      "style_id": "premium-studio",
+      "seed": 2338,
+      "prompt": "Place this product in a premium studio scene with directional lighting. Preserve the exact product and its label.",
+      "latency_sec": 10.452,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/SKU111__premium-studio.png"
+    },
+    {
+      "pair_idx": 313,
+      "sku": "SKU111",
+      "style_id": "everyday-lifestyle",
+      "seed": 2339,
+      "prompt": "Put this product in a realistic everyday setting with natural light. Preserve the exact product and its label.",
+      "latency_sec": 10.449,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/SKU111__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 314,
+      "sku": "SKU111",
+      "style_id": "bold-campaign",
+      "seed": 2340,
+      "prompt": "Make a bold campaign scene with saturated colors and geometric props. Preserve the exact product and its label.",
+      "latency_sec": 10.445,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/SKU111__bold-campaign.png"
+    },
+    {
+      "pair_idx": 315,
+      "sku": "SKU112",
+      "style_id": "premium-studio",
+      "seed": 2341,
+      "prompt": "Place this product in a premium studio scene with directional lighting. Preserve the exact product and its label.",
+      "latency_sec": 10.455,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/SKU112__premium-studio.png"
+    },
+    {
+      "pair_idx": 316,
+      "sku": "SKU112",
+      "style_id": "everyday-lifestyle",
+      "seed": 2342,
+      "prompt": "Put this product in a realistic everyday setting with natural light. Preserve the exact product and its label.",
+      "latency_sec": 10.454,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/SKU112__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 317,
+      "sku": "SKU112",
+      "style_id": "bold-campaign",
+      "seed": 2343,
+      "prompt": "Make a bold campaign scene with saturated colors and geometric props. Preserve the exact product and its label.",
+      "latency_sec": 10.453,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/SKU112__bold-campaign.png"
+    },
+    {
+      "pair_idx": 318,
+      "sku": "SKU113",
+      "style_id": "premium-studio",
+      "seed": 2344,
+      "prompt": "Place this product in a premium studio scene with directional lighting. Preserve the exact product and its label.",
+      "latency_sec": 10.452,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/SKU113__premium-studio.png"
+    },
+    {
+      "pair_idx": 319,
+      "sku": "SKU113",
+      "style_id": "everyday-lifestyle",
+      "seed": 2345,
+      "prompt": "Put this product in a realistic everyday setting with natural light. Preserve the exact product and its label.",
+      "latency_sec": 10.45,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/SKU113__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 320,
+      "sku": "SKU113",
+      "style_id": "bold-campaign",
+      "seed": 2346,
+      "prompt": "Make a bold campaign scene with saturated colors and geometric props. Preserve the exact product and its label.",
+      "latency_sec": 10.443,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/SKU113__bold-campaign.png"
+    },
+    {
+      "pair_idx": 321,
+      "sku": "SKU114",
+      "style_id": "premium-studio",
+      "seed": 2347,
+      "prompt": "Place this product in a premium studio scene with directional lighting. Preserve the exact product and its label.",
+      "latency_sec": 10.446,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/SKU114__premium-studio.png"
+    },
+    {
+      "pair_idx": 322,
+      "sku": "SKU114",
+      "style_id": "everyday-lifestyle",
+      "seed": 2348,
+      "prompt": "Put this product in a realistic everyday setting with natural light. Preserve the exact product and its label.",
+      "latency_sec": 10.455,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/SKU114__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 323,
+      "sku": "SKU114",
+      "style_id": "bold-campaign",
+      "seed": 2349,
+      "prompt": "Make a bold campaign scene with saturated colors and geometric props. Preserve the exact product and its label.",
+      "latency_sec": 10.444,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/lora_raw_base/SKU114__bold-campaign.png"
+    }
+  ]
+}

@@ -1,0 +1,354 @@
+{
+  "run_name": "prompt_only_base",
+  "checkpoint": "black-forest-labs/FLUX.2-klein-base-4B",
+  "use_distilled": false,
+  "lora_path": null,
+  "lora_loaded": false,
+  "lora_scale": null,
+  "prompt_mode": "strong",
+  "steps": 20,
+  "guidance_scale": 4.0,
+  "height": 768,
+  "width": 768,
+  "seed_base": 2026,
+  "gpu_name": "NVIDIA A100-SXM4-80GB",
+  "num_images": 36,
+  "mean_latency_sec": 9.454,
+  "p50_latency_sec": 9.384,
+  "p95_latency_sec": 9.403,
+  "peak_vram_gb": 16.29,
+  "env_versions": {
+    "torch": "2.14.1+cu130",
+    "diffusers": "0.44.0.dev0",
+    "transformers": "5.27.1",
+    "peft": "0.22.0",
+    "accelerate": "1.16.0",
+    "safetensors": "0.8.0"
+  },
+  "records": [
+    {
+      "pair_idx": 96,
+      "sku": "FLT33",
+      "style_id": "premium-studio",
+      "seed": 2122,
+      "prompt": "Place this exact product in a premium studio product photography scene with a restrained neutral palette, sculptural stone or matte plinth surfaces, and controlled directional studio lighting with soft realistic contact shadows and natural reflections. Strictly preserve the exact product shape, all defining parts, original color variant, surface material, optical transparency/reflections, and every character of the printed brand label wordmark unchanged.",
+      "latency_sec": 12.071,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/FLT33__premium-studio.png"
+    },
+    {
+      "pair_idx": 97,
+      "sku": "FLT33",
+      "style_id": "everyday-lifestyle",
+      "seed": 2123,
+      "prompt": "Place this exact product in a realistic everyday lifestyle setting appropriate for its category with warm natural window light, plausible real-world product scale, authentic home or daily-use surfaces, subtle depth of field, and realistic contact shadows. Strictly preserve the exact product shape, all defining parts, original color variant, surface material, optical transparency/reflections, and every character of the printed brand label wordmark unchanged.",
+      "latency_sec": 9.298,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/FLT33__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 98,
+      "sku": "FLT33",
+      "style_id": "bold-campaign",
+      "seed": 2124,
+      "prompt": "Place this exact product in a bold advertising campaign scene featuring saturated color-blocked backdrops, architectural geometric props and pedestals, and crisp graphic directional shadows. Keep the product's original coloring, exact shape, all defining parts, surface material, optical transparency/reflections, and every character of the printed brand label wordmark strictly unchanged.",
+      "latency_sec": 9.327,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/FLT33__bold-campaign.png"
+    },
+    {
+      "pair_idx": 99,
+      "sku": "GOG34",
+      "style_id": "premium-studio",
+      "seed": 2125,
+      "prompt": "Place this exact product in a premium studio product photography scene with a restrained neutral palette, sculptural stone or matte plinth surfaces, and controlled directional studio lighting with soft realistic contact shadows and natural reflections. Strictly preserve the exact product shape, all defining parts, original color variant, surface material, optical transparency/reflections, and every character of the printed brand label wordmark unchanged.",
+      "latency_sec": 9.349,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/GOG34__premium-studio.png"
+    },
+    {
+      "pair_idx": 100,
+      "sku": "GOG34",
+      "style_id": "everyday-lifestyle",
+      "seed": 2126,
+      "prompt": "Place this exact product in a realistic everyday lifestyle setting appropriate for its category with warm natural window light, plausible real-world product scale, authentic home or daily-use surfaces, subtle depth of field, and realistic contact shadows. Strictly preserve the exact product shape, all defining parts, original color variant, surface material, optical transparency/reflections, and every character of the printed brand label wordmark unchanged.",
+      "latency_sec": 9.36,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/GOG34__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 101,
+      "sku": "GOG34",
+      "style_id": "bold-campaign",
+      "seed": 2127,
+      "prompt": "Place this exact product in a bold advertising campaign scene featuring saturated color-blocked backdrops, architectural geometric props and pedestals, and crisp graphic directional shadows. Keep the product's original coloring, exact shape, all defining parts, surface material, optical transparency/reflections, and every character of the printed brand label wordmark strictly unchanged.",
+      "latency_sec": 9.372,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/GOG34__bold-campaign.png"
+    },
+    {
+      "pair_idx": 102,
+      "sku": "HRD35",
+      "style_id": "premium-studio",
+      "seed": 2128,
+      "prompt": "Place this exact product in a premium studio product photography scene with a restrained neutral palette, sculptural stone or matte plinth surfaces, and controlled directional studio lighting with soft realistic contact shadows and natural reflections. Strictly preserve the exact product shape, all defining parts, original color variant, surface material, optical transparency/reflections, and every character of the printed brand label wordmark unchanged.",
+      "latency_sec": 9.379,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/HRD35__premium-studio.png"
+    },
+    {
+      "pair_idx": 103,
+      "sku": "HRD35",
+      "style_id": "everyday-lifestyle",
+      "seed": 2129,
+      "prompt": "Place this exact product in a realistic everyday lifestyle setting appropriate for its category with warm natural window light, plausible real-world product scale, authentic home or daily-use surfaces, subtle depth of field, and realistic contact shadows. Strictly preserve the exact product shape, all defining parts, original color variant, surface material, optical transparency/reflections, and every character of the printed brand label wordmark unchanged.",
+      "latency_sec": 9.38,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/HRD35__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 104,
+      "sku": "HRD35",
+      "style_id": "bold-campaign",
+      "seed": 2130,
+      "prompt": "Place this exact product in a bold advertising campaign scene featuring saturated color-blocked backdrops, architectural geometric props and pedestals, and crisp graphic directional shadows. Keep the product's original coloring, exact shape, all defining parts, surface material, optical transparency/reflections, and every character of the printed brand label wordmark strictly unchanged.",
+      "latency_sec": 9.375,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/HRD35__bold-campaign.png"
+    },
+    {
+      "pair_idx": 105,
+      "sku": "TRV36",
+      "style_id": "premium-studio",
+      "seed": 2131,
+      "prompt": "Place this exact product in a premium studio product photography scene with a restrained neutral palette, sculptural stone or matte plinth surfaces, and controlled directional studio lighting with soft realistic contact shadows and natural reflections. Strictly preserve the exact product shape, all defining parts, original color variant, surface material, optical transparency/reflections, and every character of the printed brand label wordmark unchanged.",
+      "latency_sec": 9.381,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/TRV36__premium-studio.png"
+    },
+    {
+      "pair_idx": 106,
+      "sku": "TRV36",
+      "style_id": "everyday-lifestyle",
+      "seed": 2132,
+      "prompt": "Place this exact product in a realistic everyday lifestyle setting appropriate for its category with warm natural window light, plausible real-world product scale, authentic home or daily-use surfaces, subtle depth of field, and realistic contact shadows. Strictly preserve the exact product shape, all defining parts, original color variant, surface material, optical transparency/reflections, and every character of the printed brand label wordmark unchanged.",
+      "latency_sec": 9.39,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/TRV36__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 107,
+      "sku": "TRV36",
+      "style_id": "bold-campaign",
+      "seed": 2133,
+      "prompt": "Place this exact product in a bold advertising campaign scene featuring saturated color-blocked backdrops, architectural geometric props and pedestals, and crisp graphic directional shadows. Keep the product's original coloring, exact shape, all defining parts, surface material, optical transparency/reflections, and every character of the printed brand label wordmark strictly unchanged.",
+      "latency_sec": 9.388,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/TRV36__bold-campaign.png"
+    },
+    {
+      "pair_idx": 300,
+      "sku": "SKU107",
+      "style_id": "premium-studio",
+      "seed": 2326,
+      "prompt": "Place this exact product in a premium studio product photography scene with a restrained neutral palette, sculptural stone or matte plinth surfaces, and controlled directional studio lighting with soft realistic contact shadows and natural reflections. Strictly preserve the exact product shape, all defining parts, original color variant, surface material, optical transparency/reflections, and every character of the printed brand label wordmark unchanged.",
+      "latency_sec": 9.384,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/SKU107__premium-studio.png"
+    },
+    {
+      "pair_idx": 301,
+      "sku": "SKU107",
+      "style_id": "everyday-lifestyle",
+      "seed": 2327,
+      "prompt": "Place this exact product in a realistic everyday lifestyle setting appropriate for its category with warm natural window light, plausible real-world product scale, authentic home or daily-use surfaces, subtle depth of field, and realistic contact shadows. Strictly preserve the exact product shape, all defining parts, original color variant, surface material, optical transparency/reflections, and every character of the printed brand label wordmark unchanged.",
+      "latency_sec": 9.38,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/SKU107__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 302,
+      "sku": "SKU107",
+      "style_id": "bold-campaign",
+      "seed": 2328,
+      "prompt": "Place this exact product in a bold advertising campaign scene featuring saturated color-blocked backdrops, architectural geometric props and pedestals, and crisp graphic directional shadows. Keep the product's original coloring, exact shape, all defining parts, surface material, optical transparency/reflections, and every character of the printed brand label wordmark strictly unchanged.",
+      "latency_sec": 9.384,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/SKU107__bold-campaign.png"
+    },
+    {
+      "pair_idx": 303,
+      "sku": "SKU108",
+      "style_id": "premium-studio",
+      "seed": 2329,
+      "prompt": "Place this exact product in a premium studio product photography scene with a restrained neutral palette, sculptural stone or matte plinth surfaces, and controlled directional studio lighting with soft realistic contact shadows and natural reflections. Strictly preserve the exact product shape, all defining parts, original color variant, surface material, optical transparency/reflections, and every character of the printed brand label wordmark unchanged.",
+      "latency_sec": 9.382,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/SKU108__premium-studio.png"
+    },
+    {
+      "pair_idx": 304,
+      "sku": "SKU108",
+      "style_id": "everyday-lifestyle",
+      "seed": 2330,
+      "prompt": "Place this exact product in a realistic everyday lifestyle setting appropriate for its category with warm natural window light, plausible real-world product scale, authentic home or daily-use surfaces, subtle depth of field, and realistic contact shadows. Strictly preserve the exact product shape, all defining parts, original color variant, surface material, optical transparency/reflections, and every character of the printed brand label wordmark unchanged.",
+      "latency_sec": 9.383,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/SKU108__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 305,
+      "sku": "SKU108",
+      "style_id": "bold-campaign",
+      "seed": 2331,
+      "prompt": "Place this exact product in a bold advertising campaign scene featuring saturated color-blocked backdrops, architectural geometric props and pedestals, and crisp graphic directional shadows. Keep the product's original coloring, exact shape, all defining parts, surface material, optical transparency/reflections, and every character of the printed brand label wordmark strictly unchanged.",
+      "latency_sec": 9.385,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/SKU108__bold-campaign.png"
+    },
+    {
+      "pair_idx": 306,
+      "sku": "SKU109",
+      "style_id": "premium-studio",
+      "seed": 2332,
+      "prompt": "Place this exact product in a premium studio product photography scene with a restrained neutral palette, sculptural stone or matte plinth surfaces, and controlled directional studio lighting with soft realistic contact shadows and natural reflections. Strictly preserve the exact product shape, all defining parts, original color variant, surface material, optical transparency/reflections, and every character of the printed brand label wordmark unchanged.",
+      "latency_sec": 9.389,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/SKU109__premium-studio.png"
+    },
+    {
+      "pair_idx": 307,
+      "sku": "SKU109",
+      "style_id": "everyday-lifestyle",
+      "seed": 2333,
+      "prompt": "Place this exact product in a realistic everyday lifestyle setting appropriate for its category with warm natural window light, plausible real-world product scale, authentic home or daily-use surfaces, subtle depth of field, and realistic contact shadows. Strictly preserve the exact product shape, all defining parts, original color variant, surface material, optical transparency/reflections, and every character of the printed brand label wordmark unchanged.",
+      "latency_sec": 9.388,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/SKU109__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 308,
+      "sku": "SKU109",
+      "style_id": "bold-campaign",
+      "seed": 2334,
+      "prompt": "Place this exact product in a bold advertising campaign scene featuring saturated color-blocked backdrops, architectural geometric props and pedestals, and crisp graphic directional shadows. Keep the product's original coloring, exact shape, all defining parts, surface material, optical transparency/reflections, and every character of the printed brand label wordmark strictly unchanged.",
+      "latency_sec": 9.383,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/SKU109__bold-campaign.png"
+    },
+    {
+      "pair_idx": 309,
+      "sku": "SKU110",
+      "style_id": "premium-studio",
+      "seed": 2335,
+      "prompt": "Place this exact product in a premium studio product photography scene with a restrained neutral palette, sculptural stone or matte plinth surfaces, and controlled directional studio lighting with soft realistic contact shadows and natural reflections. Strictly preserve the exact product shape, all defining parts, original color variant, surface material, optical transparency/reflections, and every character of the printed brand label wordmark unchanged.",
+      "latency_sec": 9.382,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/SKU110__premium-studio.png"
+    },
+    {
+      "pair_idx": 310,
+      "sku": "SKU110",
+      "style_id": "everyday-lifestyle",
+      "seed": 2336,
+      "prompt": "Place this exact product in a realistic everyday lifestyle setting appropriate for its category with warm natural window light, plausible real-world product scale, authentic home or daily-use surfaces, subtle depth of field, and realistic contact shadows. Strictly preserve the exact product shape, all defining parts, original color variant, surface material, optical transparency/reflections, and every character of the printed brand label wordmark unchanged.",
+      "latency_sec": 9.381,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/SKU110__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 311,
+      "sku": "SKU110",
+      "style_id": "bold-campaign",
+      "seed": 2337,
+      "prompt": "Place this exact product in a bold advertising campaign scene featuring saturated color-blocked backdrops, architectural geometric props and pedestals, and crisp graphic directional shadows. Keep the product's original coloring, exact shape, all defining parts, surface material, optical transparency/reflections, and every character of the printed brand label wordmark strictly unchanged.",
+      "latency_sec": 9.376,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/SKU110__bold-campaign.png"
+    },
+    {
+      "pair_idx": 312,
+      "sku": "SKU111",
+      "style_id": "premium-studio",
+      "seed": 2338,
+      "prompt": "Place this exact product in a premium studio product photography scene with a restrained neutral palette, sculptural stone or matte plinth surfaces, and controlled directional studio lighting with soft realistic contact shadows and natural reflections. Strictly preserve the exact product shape, all defining parts, original color variant, surface material, optical transparency/reflections, and every character of the printed brand label wordmark unchanged.",
+      "latency_sec": 9.384,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/SKU111__premium-studio.png"
+    },
+    {
+      "pair_idx": 313,
+      "sku": "SKU111",
+      "style_id": "everyday-lifestyle",
+      "seed": 2339,
+      "prompt": "Place this exact product in a realistic everyday lifestyle setting appropriate for its category with warm natural window light, plausible real-world product scale, authentic home or daily-use surfaces, subtle depth of field, and realistic contact shadows. Strictly preserve the exact product shape, all defining parts, original color variant, surface material, optical transparency/reflections, and every character of the printed brand label wordmark unchanged.",
+      "latency_sec": 9.385,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/SKU111__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 314,
+      "sku": "SKU111",
+      "style_id": "bold-campaign",
+      "seed": 2340,
+      "prompt": "Place this exact product in a bold advertising campaign scene featuring saturated color-blocked backdrops, architectural geometric props and pedestals, and crisp graphic directional shadows. Keep the product's original coloring, exact shape, all defining parts, surface material, optical transparency/reflections, and every character of the printed brand label wordmark strictly unchanged.",
+      "latency_sec": 9.388,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/SKU111__bold-campaign.png"
+    },
+    {
+      "pair_idx": 315,
+      "sku": "SKU112",
+      "style_id": "premium-studio",
+      "seed": 2341,
+      "prompt": "Place this exact product in a premium studio product photography scene with a restrained neutral palette, sculptural stone or matte plinth surfaces, and controlled directional studio lighting with soft realistic contact shadows and natural reflections. Strictly preserve the exact product shape, all defining parts, original color variant, surface material, optical transparency/reflections, and every character of the printed brand label wordmark unchanged.",
+      "latency_sec": 9.383,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/SKU112__premium-studio.png"
+    },
+    {
+      "pair_idx": 316,
+      "sku": "SKU112",
+      "style_id": "everyday-lifestyle",
+      "seed": 2342,
+      "prompt": "Place this exact product in a realistic everyday lifestyle setting appropriate for its category with warm natural window light, plausible real-world product scale, authentic home or daily-use surfaces, subtle depth of field, and realistic contact shadows. Strictly preserve the exact product shape, all defining parts, original color variant, surface material, optical transparency/reflections, and every character of the printed brand label wordmark unchanged.",
+      "latency_sec": 9.388,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/SKU112__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 317,
+      "sku": "SKU112",
+      "style_id": "bold-campaign",
+      "seed": 2343,
+      "prompt": "Place this exact product in a bold advertising campaign scene featuring saturated color-blocked backdrops, architectural geometric props and pedestals, and crisp graphic directional shadows. Keep the product's original coloring, exact shape, all defining parts, surface material, optical transparency/reflections, and every character of the printed brand label wordmark strictly unchanged.",
+      "latency_sec": 9.385,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/SKU112__bold-campaign.png"
+    },
+    {
+      "pair_idx": 318,
+      "sku": "SKU113",
+      "style_id": "premium-studio",
+      "seed": 2344,
+      "prompt": "Place this exact product in a premium studio product photography scene with a restrained neutral palette, sculptural stone or matte plinth surfaces, and controlled directional studio lighting with soft realistic contact shadows and natural reflections. Strictly preserve the exact product shape, all defining parts, original color variant, surface material, optical transparency/reflections, and every character of the printed brand label wordmark unchanged.",
+      "latency_sec": 9.392,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/SKU113__premium-studio.png"
+    },
+    {
+      "pair_idx": 319,
+      "sku": "SKU113",
+      "style_id": "everyday-lifestyle",
+      "seed": 2345,
+      "prompt": "Place this exact product in a realistic everyday lifestyle setting appropriate for its category with warm natural window light, plausible real-world product scale, authentic home or daily-use surfaces, subtle depth of field, and realistic contact shadows. Strictly preserve the exact product shape, all defining parts, original color variant, surface material, optical transparency/reflections, and every character of the printed brand label wordmark unchanged.",
+      "latency_sec": 9.417,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/SKU113__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 320,
+      "sku": "SKU113",
+      "style_id": "bold-campaign",
+      "seed": 2346,
+      "prompt": "Place this exact product in a bold advertising campaign scene featuring saturated color-blocked backdrops, architectural geometric props and pedestals, and crisp graphic directional shadows. Keep the product's original coloring, exact shape, all defining parts, surface material, optical transparency/reflections, and every character of the printed brand label wordmark strictly unchanged.",
+      "latency_sec": 9.398,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/SKU113__bold-campaign.png"
+    },
+    {
+      "pair_idx": 321,
+      "sku": "SKU114",
+      "style_id": "premium-studio",
+      "seed": 2347,
+      "prompt": "Place this exact product in a premium studio product photography scene with a restrained neutral palette, sculptural stone or matte plinth surfaces, and controlled directional studio lighting with soft realistic contact shadows and natural reflections. Strictly preserve the exact product shape, all defining parts, original color variant, surface material, optical transparency/reflections, and every character of the printed brand label wordmark unchanged.",
+      "latency_sec": 9.383,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/SKU114__premium-studio.png"
+    },
+    {
+      "pair_idx": 322,
+      "sku": "SKU114",
+      "style_id": "everyday-lifestyle",
+      "seed": 2348,
+      "prompt": "Place this exact product in a realistic everyday lifestyle setting appropriate for its category with warm natural window light, plausible real-world product scale, authentic home or daily-use surfaces, subtle depth of field, and realistic contact shadows. Strictly preserve the exact product shape, all defining parts, original color variant, surface material, optical transparency/reflections, and every character of the printed brand label wordmark unchanged.",
+      "latency_sec": 9.385,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/SKU114__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 323,
+      "sku": "SKU114",
+      "style_id": "bold-campaign",
+      "seed": 2349,
+      "prompt": "Place this exact product in a bold advertising campaign scene featuring saturated color-blocked backdrops, architectural geometric props and pedestals, and crisp graphic directional shadows. Keep the product's original coloring, exact shape, all defining parts, surface material, optical transparency/reflections, and every character of the printed brand label wordmark strictly unchanged.",
+      "latency_sec": 9.389,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/prompt_only_base/SKU114__bold-campaign.png"
+    }
+  ]
+}

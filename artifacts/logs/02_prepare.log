@@ -1,0 +1,13 @@
+/usr/local/lib/python3.13/dist-packages/huggingface_hub/constants.py:304: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Creating parquet from Arrow format:   0%|          | 0/8 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 8/8 [00:00<00:00, 3167.01ba/s]
+Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 288 examples [00:00, 42881.06 examples/s]
+✅ Built HF img2img dataset [raw] -> /content/hf_datasets/flux2_edit_raw
+   Rows: 288 | Columns: ['cond_image', 'target_image', 'caption', 'sku', 'style_id']
+   Sample caption[0]: Place this product in a premium studio scene with directional lighting. Preserve the exact product and its label....
+Creating parquet from Arrow format:   0%|          | 0/8 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 8/8 [00:00<00:00, 2838.30ba/s]
+Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 288 examples [00:00, 48355.13 examples/s]
+✅ Built HF img2img dataset [recaptioned] -> /content/hf_datasets/flux2_edit_recaptioned
+   Rows: 288 | Columns: ['cond_image', 'target_image', 'caption', 'sku', 'style_id']
+   Metadata-anchored rows: 144/288 (dropout=0.5)
+   Sample caption[0]: [STYLE_PREMIUM_STUDIO] Place this exact product in a premium studio product photography scene with a restrained neutral palette, sculptural stone or matte plint...

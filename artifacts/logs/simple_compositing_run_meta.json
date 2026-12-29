@@ -1,0 +1,302 @@
+{
+  "method": "simple_compositing",
+  "base_checkpoint": "black-forest-labs/FLUX.2-klein-base-4B",
+  "segmentation_model": "ZhengPeng7/BiRefNet",
+  "steps": 20,
+  "guidance_scale": 4.0,
+  "num_images": 36,
+  "mean_latency_sec": 5.281,
+  "p50_latency_sec": 5.213,
+  "p95_latency_sec": 5.911,
+  "peak_vram_gb": 16.3,
+  "records": [
+    {
+      "pair_idx": 96,
+      "sku": "FLT33",
+      "style_id": "premium-studio",
+      "seed": 2122,
+      "latency_sec": 6.258,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/FLT33__premium-studio.png"
+    },
+    {
+      "pair_idx": 97,
+      "sku": "FLT33",
+      "style_id": "everyday-lifestyle",
+      "seed": 2123,
+      "latency_sec": 5.91,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/FLT33__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 98,
+      "sku": "FLT33",
+      "style_id": "bold-campaign",
+      "seed": 2124,
+      "latency_sec": 5.913,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/FLT33__bold-campaign.png"
+    },
+    {
+      "pair_idx": 99,
+      "sku": "GOG34",
+      "style_id": "premium-studio",
+      "seed": 2125,
+      "latency_sec": 5.195,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/GOG34__premium-studio.png"
+    },
+    {
+      "pair_idx": 100,
+      "sku": "GOG34",
+      "style_id": "everyday-lifestyle",
+      "seed": 2126,
+      "latency_sec": 5.201,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/GOG34__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 101,
+      "sku": "GOG34",
+      "style_id": "bold-campaign",
+      "seed": 2127,
+      "latency_sec": 5.205,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/GOG34__bold-campaign.png"
+    },
+    {
+      "pair_idx": 102,
+      "sku": "HRD35",
+      "style_id": "premium-studio",
+      "seed": 2128,
+      "latency_sec": 5.2,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/HRD35__premium-studio.png"
+    },
+    {
+      "pair_idx": 103,
+      "sku": "HRD35",
+      "style_id": "everyday-lifestyle",
+      "seed": 2129,
+      "latency_sec": 5.206,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/HRD35__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 104,
+      "sku": "HRD35",
+      "style_id": "bold-campaign",
+      "seed": 2130,
+      "latency_sec": 5.208,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/HRD35__bold-campaign.png"
+    },
+    {
+      "pair_idx": 105,
+      "sku": "TRV36",
+      "style_id": "premium-studio",
+      "seed": 2131,
+      "latency_sec": 5.222,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/TRV36__premium-studio.png"
+    },
+    {
+      "pair_idx": 106,
+      "sku": "TRV36",
+      "style_id": "everyday-lifestyle",
+      "seed": 2132,
+      "latency_sec": 5.22,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/TRV36__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 107,
+      "sku": "TRV36",
+      "style_id": "bold-campaign",
+      "seed": 2133,
+      "latency_sec": 5.222,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/TRV36__bold-campaign.png"
+    },
+    {
+      "pair_idx": 300,
+      "sku": "SKU107",
+      "style_id": "premium-studio",
+      "seed": 2326,
+      "latency_sec": 5.209,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/SKU107__premium-studio.png"
+    },
+    {
+      "pair_idx": 301,
+      "sku": "SKU107",
+      "style_id": "everyday-lifestyle",
+      "seed": 2327,
+      "latency_sec": 5.213,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/SKU107__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 302,
+      "sku": "SKU107",
+      "style_id": "bold-campaign",
+      "seed": 2328,
+      "latency_sec": 5.21,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/SKU107__bold-campaign.png"
+    },
+    {
+      "pair_idx": 303,
+      "sku": "SKU108",
+      "style_id": "premium-studio",
+      "seed": 2329,
+      "latency_sec": 5.211,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/SKU108__premium-studio.png"
+    },
+    {
+      "pair_idx": 304,
+      "sku": "SKU108",
+      "style_id": "everyday-lifestyle",
+      "seed": 2330,
+      "latency_sec": 5.21,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/SKU108__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 305,
+      "sku": "SKU108",
+      "style_id": "bold-campaign",
+      "seed": 2331,
+      "latency_sec": 5.209,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/SKU108__bold-campaign.png"
+    },
+    {
+      "pair_idx": 306,
+      "sku": "SKU109",
+      "style_id": "premium-studio",
+      "seed": 2332,
+      "latency_sec": 5.215,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/SKU109__premium-studio.png"
+    },
+    {
+      "pair_idx": 307,
+      "sku": "SKU109",
+      "style_id": "everyday-lifestyle",
+      "seed": 2333,
+      "latency_sec": 5.218,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/SKU109__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 308,
+      "sku": "SKU109",
+      "style_id": "bold-campaign",
+      "seed": 2334,
+      "latency_sec": 5.217,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/SKU109__bold-campaign.png"
+    },
+    {
+      "pair_idx": 309,
+      "sku": "SKU110",
+      "style_id": "premium-studio",
+      "seed": 2335,
+      "latency_sec": 5.213,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/SKU110__premium-studio.png"
+    },
+    {
+      "pair_idx": 310,
+      "sku": "SKU110",
+      "style_id": "everyday-lifestyle",
+      "seed": 2336,
+      "latency_sec": 5.211,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/SKU110__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 311,
+      "sku": "SKU110",
+      "style_id": "bold-campaign",
+      "seed": 2337,
+      "latency_sec": 5.209,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/SKU110__bold-campaign.png"
+    },
+    {
+      "pair_idx": 312,
+      "sku": "SKU111",
+      "style_id": "premium-studio",
+      "seed": 2338,
+      "latency_sec": 5.206,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/SKU111__premium-studio.png"
+    },
+    {
+      "pair_idx": 313,
+      "sku": "SKU111",
+      "style_id": "everyday-lifestyle",
+      "seed": 2339,
+      "latency_sec": 5.214,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/SKU111__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 314,
+      "sku": "SKU111",
+      "style_id": "bold-campaign",
+      "seed": 2340,
+      "latency_sec": 5.212,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/SKU111__bold-campaign.png"
+    },
+    {
+      "pair_idx": 315,
+      "sku": "SKU112",
+      "style_id": "premium-studio",
+      "seed": 2341,
+      "latency_sec": 5.214,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/SKU112__premium-studio.png"
+    },
+    {
+      "pair_idx": 316,
+      "sku": "SKU112",
+      "style_id": "everyday-lifestyle",
+      "seed": 2342,
+      "latency_sec": 5.219,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/SKU112__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 317,
+      "sku": "SKU112",
+      "style_id": "bold-campaign",
+      "seed": 2343,
+      "latency_sec": 5.218,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/SKU112__bold-campaign.png"
+    },
+    {
+      "pair_idx": 318,
+      "sku": "SKU113",
+      "style_id": "premium-studio",
+      "seed": 2344,
+      "latency_sec": 5.22,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/SKU113__premium-studio.png"
+    },
+    {
+      "pair_idx": 319,
+      "sku": "SKU113",
+      "style_id": "everyday-lifestyle",
+      "seed": 2345,
+      "latency_sec": 5.221,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/SKU113__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 320,
+      "sku": "SKU113",
+      "style_id": "bold-campaign",
+      "seed": 2346,
+      "latency_sec": 5.229,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/SKU113__bold-campaign.png"
+    },
+    {
+      "pair_idx": 321,
+      "sku": "SKU114",
+      "style_id": "premium-studio",
+      "seed": 2347,
+      "latency_sec": 5.215,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/SKU114__premium-studio.png"
+    },
+    {
+      "pair_idx": 322,
+      "sku": "SKU114",
+      "style_id": "everyday-lifestyle",
+      "seed": 2348,
+      "latency_sec": 5.212,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/SKU114__everyday-lifestyle.png"
+    },
+    {
+      "pair_idx": 323,
+      "sku": "SKU114",
+      "style_id": "bold-campaign",
+      "seed": 2349,
+      "latency_sec": 5.213,
+      "output_path": "/content/drive/MyDrive/meli_tech_challenge/a100_out/runs/simple_compositing/SKU114__bold-campaign.png"
+    }
+  ]
+}
