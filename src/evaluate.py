@@ -122,12 +122,16 @@ def compute_vision_metrics(
     def get_siglip_img(img: Image.Image) -> torch.Tensor:
         inp = siglip_proc(images=img, return_tensors="pt").to(device)
         feat = siglip_model.get_image_features(**inp)
+        if not isinstance(feat, torch.Tensor):
+            feat = getattr(feat, "pooler_output", feat[0])
         return torch.nn.functional.normalize(feat, dim=-1)
 
     @torch.no_grad()
     def get_siglip_txt(text: str) -> torch.Tensor:
         inp = siglip_proc(text=[text], padding="max_length", truncation=True, return_tensors="pt").to(device)
         feat = siglip_model.get_text_features(**inp)
+        if not isinstance(feat, torch.Tensor):
+            feat = getattr(feat, "pooler_output", feat[0])
         return torch.nn.functional.normalize(feat, dim=-1)
 
     # Precompute style text embeddings, catalog caches, and GT target embeddings
