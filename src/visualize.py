@@ -18,9 +18,9 @@ from PIL import Image
 METHOD_DISPLAY = {
     "gt_target": "Synthetic GT\n(Nano Banana 3)",
     "simple_compositing": "Simple\nCompositing",
-    "prompt_only_base": "Prompt-Only\n4B Base (50s)",
-    "lora_raw_base": "LoRA v1 Raw\n4B Base (50s)",
-    "lora_recap_base": "LoRA v2 Recap\n4B Base (50s)",
+    "prompt_only_base": "Prompt-Only\n4B Base (28s)",
+    "lora_raw_base": "LoRA v1 Raw\n4B Base (28s)",
+    "lora_recap_base": "LoRA v2 Recap\n4B Base (28s)",
     "distilled_4step_base": "4-Step Distilled\nNo LoRA (4s)",
     "distilled_4step_lora": "4-Step Distilled\n+ LoRA (4s)",
 }

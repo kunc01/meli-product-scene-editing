@@ -73,15 +73,16 @@ accelerate launch --mixed_precision=bf16 "${TRAIN_SCRIPT}" \
   --caption_column="caption" \
   --output_dir="${ADAPTERS_ROOT}/lora_raw_r16" \
   --mixed_precision="bf16" \
-  --resolution=1024 \
-  --train_batch_size=2 \
-  --gradient_accumulation_steps=2 \
+  --resolution=768 \
+  --train_batch_size=1 \
+  --gradient_accumulation_steps=4 \
   --learning_rate=1e-4 \
   --lr_scheduler="cosine" \
-  --lr_warmup_steps=50 \
+  --lr_warmup_steps=40 \
   --rank=16 \
-  --max_train_steps=500 \
-  --checkpointing_steps=250 \
+  --max_train_steps=400 \
+  --checkpointing_steps=200 \
+  --use_8bit_adam \
   --gradient_checkpointing \
   --cache_latents \
   --seed=42 \
@@ -97,15 +98,16 @@ accelerate launch --mixed_precision=bf16 "${TRAIN_SCRIPT}" \
   --caption_column="caption" \
   --output_dir="${ADAPTERS_ROOT}/lora_recap_r16" \
   --mixed_precision="bf16" \
-  --resolution=1024 \
-  --train_batch_size=2 \
-  --gradient_accumulation_steps=2 \
+  --resolution=768 \
+  --train_batch_size=1 \
+  --gradient_accumulation_steps=4 \
   --learning_rate=1e-4 \
   --lr_scheduler="cosine" \
-  --lr_warmup_steps=50 \
+  --lr_warmup_steps=40 \
   --rank=16 \
-  --max_train_steps=500 \
-  --checkpointing_steps=250 \
+  --max_train_steps=400 \
+  --checkpointing_steps=200 \
+  --use_8bit_adam \
   --gradient_checkpointing \
   --cache_latents \
   --seed=42 \

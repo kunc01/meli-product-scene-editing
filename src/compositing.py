@@ -132,7 +132,12 @@ def main() -> None:
 
     pipe = Flux2KleinPipeline.from_pretrained(
         cfg["project"]["base_checkpoint"], torch_dtype=dtype
-    ).to(device)
+    )
+    total_vram_gb = torch.cuda.get_device_properties(0).total_memory / (1024 ** 3) if device == "cuda" else 0.0
+    if device == "cuda" and total_vram_gb < 32.0:
+        pipe.enable_model_cpu_offload()
+    else:
+        pipe.to(device)
 
     seed_base = int(cfg["inference"]["seed_base"])
     steps = int(cfg["inference"]["base_steps"])
