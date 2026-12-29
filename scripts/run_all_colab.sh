@@ -74,16 +74,14 @@ accelerate launch --mixed_precision=bf16 "${TRAIN_SCRIPT}" \
   --output_dir="${ADAPTERS_ROOT}/lora_raw_r16" \
   --mixed_precision="bf16" \
   --resolution=512 \
-  --train_batch_size=1 \
-  --gradient_accumulation_steps=4 \
+  --train_batch_size=4 \
+  --gradient_accumulation_steps=1 \
   --learning_rate=1e-4 \
   --lr_scheduler="cosine" \
-  --lr_warmup_steps=30 \
+  --lr_warmup_steps=25 \
   --rank=16 \
-  --max_train_steps=300 \
-  --checkpointing_steps=150 \
-  --use_8bit_adam \
-  --gradient_checkpointing \
+  --max_train_steps=250 \
+  --checkpointing_steps=250 \
   --cache_latents \
   --seed=42 \
   2>&1 | tee "${LOGS_ROOT}/05a_train_lora_raw.log"
@@ -99,16 +97,14 @@ accelerate launch --mixed_precision=bf16 "${TRAIN_SCRIPT}" \
   --output_dir="${ADAPTERS_ROOT}/lora_recap_r16" \
   --mixed_precision="bf16" \
   --resolution=512 \
-  --train_batch_size=1 \
-  --gradient_accumulation_steps=4 \
+  --train_batch_size=4 \
+  --gradient_accumulation_steps=1 \
   --learning_rate=1e-4 \
   --lr_scheduler="cosine" \
-  --lr_warmup_steps=30 \
+  --lr_warmup_steps=25 \
   --rank=16 \
-  --max_train_steps=300 \
-  --checkpointing_steps=150 \
-  --use_8bit_adam \
-  --gradient_checkpointing \
+  --max_train_steps=250 \
+  --checkpointing_steps=250 \
   --cache_latents \
   --seed=42 \
   2>&1 | tee "${LOGS_ROOT}/05b_train_lora_recap.log"
